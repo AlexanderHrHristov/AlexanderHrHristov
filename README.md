@@ -1,3 +1,7 @@
+## 🏆 GitHub Trophies
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AlexanderHrHristov&theme=onedark&row=1&column=6&margin-w=8&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+
 ## Hi there 👋
 
 <!--
