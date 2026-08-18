@@ -132,11 +132,12 @@ Vibe Coding Basics
 
 ---
 
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=AlexanderHrHristov&theme=onedark&row=1&column=6&margin-w=8&no-bg=true&no-frame=true" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=AlexanderHrHristov&amp;theme=onedark&amp;row=1&amp;column=6&amp;margin-w=8&amp;no-bg=true&amp;no-frame=true" alt="GitHub Trophies" />
   </a>
 </p>
 
