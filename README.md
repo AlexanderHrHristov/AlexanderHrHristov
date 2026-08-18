@@ -132,11 +132,4 @@ Vibe Coding Basics
 
 ---
 
-
-## 📈 GitHub Activity
-
-<!-- GitHub statistics / activity widgets -->
-
----
-
 > **Building practical technology where pharmaceutical expertise, supply chain and operations meet.**
