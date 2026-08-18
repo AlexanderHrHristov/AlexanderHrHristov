@@ -135,10 +135,16 @@ Vibe Coding Basics
 
 ## 🏆 GitHub Trophies
 
+## 📊 GitHub Activity
+
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=AlexanderHrHristov&amp;theme=onedark&amp;row=1&amp;column=6&amp;margin-w=8&amp;no-bg=true&amp;no-frame=true" alt="GitHub Trophies" />
-  </a>
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api?username=AlexanderHrHristov&show_icons=true&theme=github_dark&hide_border=true"
+       alt="Alexander's GitHub statistics" />
+
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderHrHristov&layout=compact&theme=github_dark&hide_border=true"
+       alt="Most used languages" />
 </p>
 
 ## 📈 GitHub Activity
