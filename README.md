@@ -68,11 +68,11 @@ Django · PostgreSQL · SQL
 
 ### Tools & Infrastructure
 
-Git · GitHub · Docker · Cloud Fundamentals · FFmpeg
+GitHub · Docker · Cloud Fundamentals · FFmpeg
 
 ### Data, Automation & AI
 
-Data Analytics · Data Visualization · AI Integrations · AI-Assisted Development · Process Automation
+Data Analytics · Data Visualization · AI Integrations · AI-Assisted Development
 
 ---
 
