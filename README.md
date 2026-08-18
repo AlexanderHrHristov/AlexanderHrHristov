@@ -1,131 +1,138 @@
+# Hi, I'm Alexander Hristov 👋
+
+### Pharmaceutical Supply Chain & Operations Professional | Technology, Automation & Data
+
+I combine **20+ years of experience in pharmaceutical distribution, supply chain and logistics** with hands-on software development to build practical solutions for real operational problems.
+
+My focus is at the intersection of **pharmaceutical operations, supply chain, automation, data and AI**.
+
+## 👤 About Me
+
+💊 **20+ years in pharmaceutical distribution and supply chain**, working in regulated and operationally demanding environments
+
+📦 Experience across **supplier ordering, logistics operations, warehousing, distribution and supply chain coordination**
+
+⚙️ Strong interest in **process improvement, operational efficiency and data-driven decision-making**
+
+💻 Building practical applications with **Python, Django, JavaScript and PostgreSQL**
+
+🤖 Exploring **AI integrations, analytics and domain-specific assistants** for pharmaceutical and logistics use cases
+
+🎯 Developing a profile that combines **industry expertise + technology + automation + data**
+
+---
+
+## 🚀 Featured Projects
+
+### PiPCue
+
+**Picture-in-Picture Subtitles for Online Learning**
+
+A Chrome extension designed to keep subtitles visible while educational videos are playing in a floating Picture-in-Picture window.
+
+**Tech:** JavaScript · Chrome Extensions · Picture-in-Picture API · Web APIs
+
+---
+
+### Alex Audio Converter
+
+A Windows desktop application for downloading, converting and managing audio using practical quality profiles, format selection and real-time progress tracking.
+
+**Tech:** Python · CustomTkinter · FFmpeg · yt-dlp · Threading
+
+---
+
+### Pharma & Logistics Solutions
+
+I am developing domain-driven applications based on real pharmaceutical supply-chain and logistics workflows, including:
+
+* supplier order tracking and delivery management;
+* inventory-based order recommendations;
+* pharmaceutical logistics workflows and role-based operations;
+* GDP/GMP and pharmacy-regulation knowledge assistants;
+* supply-chain analytics and operational automation.
+
+Some projects contain business-specific workflows and are therefore private or currently under active development.
+
+---
+
+## 🛠️ Technology Stack
+
+### Languages & Front End
+
+Python · JavaScript · HTML · CSS
+
+### Back End & Data
+
+Django · PostgreSQL · SQL
+
+### Tools & Infrastructure
+
+Git · GitHub · Docker · Cloud Fundamentals · FFmpeg
+
+### Data, Automation & AI
+
+Data Analytics · Data Visualization · AI Integrations · AI-Assisted Development · Process Automation
+
+---
+
+## 🎓 Education & Technical Training
+
+### Software University (SoftUni) · 2023–2026
+
+**Python Development**
+Programming Fundamentals · Python Advanced · OOP · ORM
+
+**Web Development**
+HTML & CSS · Django Basics · Django Advanced
+
+**JavaScript**
+Programming Basics · JS Front-End
+
+**Databases**
+PostgreSQL
+
+**DevOps**
+Software Engineering & DevOps · Containers & Cloud
+
+**Data & AI**
+Data Analytics & Visualizations · AI Integrations for Developers
+
+**AI-Assisted Development**
+Vibe Coding Basics
+
+---
+
+## 💊 Domain Expertise
+
+* Pharmaceutical distribution
+* Supply chain and logistics operations
+* Supplier ordering and inventory management
+* Warehouse and distribution coordination
+* Good Distribution Practice (GDP)
+* Regulated pharmaceutical environments
+* Operational process improvement
+* Supply-chain automation
+
+### Current Professional Development
+
+📘 **Online Good Distribution Practice Training** — Inspired Pharma Training
+*Currently completing*
+
+📊 Continuing development in **data analytics and supply-chain automation**
+
+🤖 Building expertise in **AI applications for pharmaceutical and operational environments**
+
+---
+
 ## 🏆 GitHub Trophies
-<h1 align="center">Hi, I'm Alexander Hristov 👋</h1>
 
-<h3 align="center">Pharmaceutical Supply Chain Professional | Python & Django Developer</h3>
+<!-- GitHub trophy widget -->
 
-<p align="center">
-  I combine 20+ years of experience in pharmaceutical distribution, supply chain and logistics
-  with software development to build practical tools for real operational problems.
-</p>
+## 📈 GitHub Activity
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/alexander-hristov-82b92821/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alexander.hristov@proton.me">
-    <img src="https://img.shields.io/badge/Email-Contact-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<!-- GitHub statistics / activity widgets -->
 
-About Me
+---
 
-💊 Pharmaceutical supply chain and distribution professional with 20+ years of industry experience
-
-🧭 Experienced in ordering, logistics operations, warehousing and regulated distribution environments
-
-💻 Building practical desktop and web applications with Python, Django, JavaScript and PostgreSQL
-
-🤖 Exploring AI integrations, analytics and domain-specific assistants for pharma and logistics
-
-🎯 Interested in the intersection of operations, software, automation and data-driven decision-making
-
-Featured Projects
-
-PiPCue
-
-Picture-in-Picture subtitles for online learning. A Chrome extension designed to keep captions visible while users watch educational videos in a floating window.
-
-JavaScript · Chrome Extensions · Picture-in-Picture API · Web APIs
-
-Alex Audio Converter
-
-A Windows desktop application for downloading, converting and managing audio through practical quality profiles, format selection and progress tracking.
-
-Python · CustomTkinter · FFmpeg · yt-dlp · Threading
-
-Pharma & Logistics Solutions
-
-I am developing domain-driven tools based on real operational workflows, including:
-
-supplier order tracking and delivery management;
-
-inventory-based order recommendations;
-
-pharmaceutical logistics workflows and role-based operations;
-
-GDP/GMP and pharmacy regulation knowledge assistants;
-
-analytics and automation for supply chain decisions.
-
-Some of these projects contain business-specific workflows and are currently private or under active development.
-
-Tech Stack
-
-Languages and Front End
-
-
-
-
-
-
-Back End and Data
-
-
-
-
-
-Development and Infrastructure
-
-
-
-
-
-
-Education & Technical Training
-
-Software University (SoftUni) · 2023–2026
-
-Python Development: Programming Fundamentals, Advanced, OOP and ORM
-
-Web Development: HTML & CSS, Django Basics and Django Advanced
-
-JavaScript: Programming Basics and JS Front-End
-
-Databases: PostgreSQL
-
-DevOps: Software Engineering and DevOps, Containers and Cloud
-
-Data & AI: Data Analytics and Visualizations, AI Integrations for Developers
-
-AI-Assisted Development: Vibe Coding Basics
-
-Domain Expertise & Current Learning
-
-Pharmaceutical distribution and supply chain operations
-
-Logistics, supplier ordering and warehouse coordination
-
-Good Distribution Practice in regulated pharmaceutical environments
-
-Currently completing Online Good Distribution Practice Training with Inspired Pharma Training
-
-Continuing development in AI integrations, analytics and supply chain automation
-
-GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=AlexanderHrHristov&theme=onedark&row=1&column=6&margin-w=8&no-bg=true&no-frame=true" alt="GitHub Trophies" />
-  </a>
-</p>
-
-GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlexanderHrHristov&show_icons=true&theme=github_dark&hide_border=true" alt="Alexander's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderHrHristov&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <em>Building useful software where pharmaceutical expertise, logistics and technology meet.</em>
-</p>
+> **Building practical technology where pharmaceutical expertise, supply chain and operations meet.**
