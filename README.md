@@ -78,6 +78,13 @@ Data Analytics · Data Visualization · AI Integrations · AI-Assisted Developme
 
 ## 🎓 Education & Technical Training
 
+### Medical University – Sofia · 2000–2006
+
+Master of Pharmacy (MPharm)
+Faculty of Pharmacy
+
+Professional degree in Pharmacy with academic training in pharmaceutical sciences, medicinal products and healthcare.
+
 ### Software University (SoftUni) · 2023–2026
 
 **Python Development**
